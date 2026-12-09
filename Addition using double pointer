@@ -1,0 +1,21 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b, sum;
+    int *p1 = &a;
+    int *p2 = &b;
+
+    int **q1 = &p1;
+    int **q2 = &p2;
+
+    printf("Enter two numbers: ");
+    scanf("%d%d", *q1, *q2);
+
+    sum = **q1 + **q2;
+
+    printf("Sum = %d", sum);
+
+    return 0;
+}
